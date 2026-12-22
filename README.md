@@ -127,7 +127,7 @@ A few projects that show the kind of problems I like working on. The diagrams ar
   <img src="https://raw.githubusercontent.com/GOATIK-J/GOATIK-J/output/github-contribution-grid-snake.gif" alt="Animated contribution graph snake" width="100%" />
 </p>
 
-<sub>The contribution animation is generated daily by GitHub Actions. Run the “Generate contribution animation” workflow once to publish the first version.</sub>
+<sub>The contribution animation is rebuilt automatically each day by GitHub Actions.</sub>
 
 ## 07 / GITHUB FOOTPRINT
 
