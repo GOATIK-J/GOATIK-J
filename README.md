@@ -142,7 +142,7 @@ A few projects that show the kind of problems I like working on. The diagrams ar
 <div align="center">
   <h3>Good engineering is visible in the details.</h3>
   <p>Thanks for taking a look. The repositories are the best place to inspect the work.</p>
-  <a href="https://github.com/GOATIK-J?tab=repositories">REPOSITORIES</a>&nbsp; · &nbsp;<a href="https://linkedin.com/in/gatik-johar">LINKEDIN</a>
+  <a href="https://gatikjohar.dev">PORTFOLIO</a>&nbsp; · &nbsp;<a href="https://github.com/GOATIK-J?tab=repositories">REPOSITORIES</a>&nbsp; · &nbsp;<a href="https://linkedin.com/in/gatik-johar">LINKEDIN</a>
   <br/><br/>
   <sub>Designed with intention · Updated as projects evolve</sub>
 </div>
