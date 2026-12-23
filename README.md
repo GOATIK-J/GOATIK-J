@@ -2,6 +2,7 @@
   <img src="./assets/hero-banner.svg" alt="Gatik Johar — building systems that make intelligent software useful" width="100%" />
   <p>
     <a href="https://github.com/GOATIK-J?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-16263B?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+    <a href="https://gatikjohar.dev"><img src="https://img.shields.io/badge/PORTFOLIO-GATIKJOHAR.DEV-16263B?style=for-the-badge&logo=vercel&logoColor=7DDCCB" alt="Personal portfolio" /></a>
     <a href="https://linkedin.com/in/gatik-johar"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-16263B?style=for-the-badge&logo=linkedin&logoColor=7DDCCB" alt="LinkedIn" /></a>
   </p>
   <sub>SOFTWARE ENGINEERING · APPLIED AI · DATA SYSTEMS · AGENTIC APPLICATIONS</sub>
